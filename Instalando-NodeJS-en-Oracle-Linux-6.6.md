@@ -11,6 +11,7 @@ Despues hay que instalar nodeJS:
 `$ sudo yum install nodejs`
 
 `$ sudo yum install npm`
-Lo primero es instalar el GIT:
+
+Finalmente instalar el GIT:
 
 `$ sudo yum install git`
